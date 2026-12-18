@@ -6,13 +6,14 @@ Ignacio Cofone is the Professor of Law and Regulation of AI at the University of
 
 ## Key Works
 
-- The Privacy Fallacy: Harm and Power in the Information Economy (Cambridge University Press, 2023). Winner, 2025 Canadian Book Club Awards. Finalist, The Donner Prize 2024. Longlisted, Inner Temple Book Prize 2025.
+- The Privacy Fallacy: Harm and Power in the Information Economy (Cambridge University Press, 2023). Winner, 2024 Canadian Book Club Awards. Finalist, The Donner Prize 2024. Longlisted, Inner Temple Book Prize 2025.
 - Canadian Privacy Law: Cases and Comparative Materials (Emond, 2026).
 - Class Actions in Privacy Law (Routledge, 2021).
 - The Right to be Forgotten: A Canadian and Comparative Perspective (Routledge, 2020).
 - Algorithmic Opacity as a Principal-Agent Problem, 15.2 NYU Journal of Intellectual Property Law 1 (2026) (with Katherine Strandburg).
 - The Privacy Paradox Is a Misnomer: Data Under Structural Uncertainty, 10 Georgetown Law Technology Review 1 (2026).
-- Institutional Accountability and Traceable Reasoning in Algorithmic Adjudication: Beyond Trustworthy AI, Cambridge Forum on AI Law and Governance (2026).
+- A Four-Condition Account for Consent's Role in Personal Information Flows, 29 Ethics and Information Technology 2 (2027).
+- Institutional Accountability in Algorithmic Adjudication: Beyond Trustworthy AI, Cambridge Forum on AI Law and Governance (forthcoming).
 - Consent, Design, and Deceit: A Bottom-up Proposal for Regulating Dark Patterns, University of Toronto Law Journal (forthcoming 2026) (with Henry Coomes).
 - The Overstated Cost of AI Fairness in Criminal Justice, 100 Indiana Law Journal 1431 (2025) (with Warut Khern-am-nuai).
 - Certifying Privacy Class Actions, 37 Harvard Journal of Law and Technology 1149 (2023).
@@ -31,7 +32,7 @@ Cofone is a scholar on AI regulation, privacy law, and data protection. His rese
 - Privacy paradox
 - Information economy
 - Collective data harms and group-level privacy harm 
-- lausible information: information categories between personal data and anonymous data
+- Plausible information: information categories between personal data and anonymous data
 - AI regulation as institutional design problem
 - The fairness-accuracy tradeoff in criminal justice
 - Deepfakes and synthetic media

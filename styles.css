@@ -251,7 +251,7 @@ nav a.current { color: var(--ink); border-color: var(--accent); }
 /* PROSE */
 .prose p {
   margin-bottom: 18px;
-  font-size: 17px;
+  font-size: 16px;
   line-height: 1.72;
   color: var(--ink);
 }
@@ -520,7 +520,7 @@ footer {
 /* === index-v7.html === */
 /* BIO */
 .bio-wrap {
-  max-width: 990px;
+  max-width: 980px;
   margin: 0 auto;
   padding: 56px 24px 64px;
 }

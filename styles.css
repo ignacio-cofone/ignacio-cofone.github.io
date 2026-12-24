@@ -5,7 +5,7 @@
 :root {
   --ink: #1a1a1a;
   --ink-soft: #4a4a4a;
-  --ink-muted: #8a7e6e;
+  --ink-muted: #6b6153;
   --paper: #f3f2ee;
   --paper-deep: #ece8e6;
   --rule: #dbd6d4;
@@ -365,20 +365,17 @@ nav a.current { color: var(--ink); border-color: var(--accent); }
 }
 
 .awards {
-  background: var(--paper-deep);
-  padding: 18px 22px;
-  border-left: 3px solid var(--accent);
   margin-bottom: 26px;
   font-size: 15px;
-  line-height: 1.6;
+  line-height: 1.7;
+  color: var(--ink-soft);
 }
 
 .awards .label {
   font-family: 'Newsreader', serif;
-  font-weight: 500;
+  font-weight: 600;
   font-size: 16px;
-  letter-spacing: 0.04em;
-  color: var(--accent);
+  color: var(--ink);
   margin-bottom: 8px;
   display: block;
 }
@@ -473,7 +470,7 @@ footer {
 .footer-links a:hover { color: var(--accent); border-color: var(--accent); }
 
 @media (max-width: 720px) {
-  .topbar { padding: 16px 24px; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .topbar { position: static; padding: 16px 24px; flex-direction: column; gap: 14px; align-items: flex-start; }
 
   nav ul { gap: 18px; flex-wrap: wrap; }
 
@@ -624,3 +621,6 @@ main {
   font-style: normal;
   font-weight: 400;
 }
+
+/* SPEAKING PAGE */
+.keynotes p + p { margin-top: 8px; }

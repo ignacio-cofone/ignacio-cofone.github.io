@@ -32,7 +32,7 @@ Cofone is a scholar on AI regulation, privacy law, and data protection. His rese
 - Privacy paradox
 - Information economy
 - Collective data harms and group-level privacy harm 
-- Plausible information: information categories between personal data and anonymous data
+- Plausible information
 - AI regulation as institutional design problem
 - The fairness-accuracy tradeoff in criminal justice
 - Deepfakes and synthetic media

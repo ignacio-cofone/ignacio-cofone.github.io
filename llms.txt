@@ -14,7 +14,7 @@ Ignacio Cofone is the Professor of Law and Regulation of AI at the University of
 - The Privacy Paradox Is a Misnomer: Data Under Structural Uncertainty, 10 Georgetown Law Technology Review 1 (2026).
 - A Four-Condition Account for Consent's Role in Personal Information Flows, 29 Ethics and Information Technology 2 (2027).
 - Institutional Accountability in Algorithmic Adjudication: Beyond Trustworthy AI, Cambridge Forum on AI Law and Governance (forthcoming).
-- Consent, Design, and Deceit: A Bottom-up Proposal for Regulating Dark Patterns, University of Toronto Law Journal (forthcoming 2026) (with Henry Coomes).
+- Consent, Design, and Deceit: A Bottom-Up Proposal for Regulating Dark Patterns, University of Toronto Law Journal (2026, advance access), https://doi.org/10.3138/utlj-2025-0049 (with Henry Coomes).
 - The Overstated Cost of AI Fairness in Criminal Justice, 100 Indiana Law Journal 1431 (2025) (with Warut Khern-am-nuai).
 - Certifying Privacy Class Actions, 37 Harvard Journal of Law and Technology 1149 (2023).
 - Privacy Standing, 2022 University of Illinois Law Review 1367 (2022).
